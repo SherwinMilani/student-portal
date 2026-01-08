@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Portal | Sherwin Milano</title>
+  <meta name="description" content="Accessible student profile portal with academics overview, GPA, and current enrollment." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap header-inner">
+      <div class="brand" aria-label="Site brand">
+        <div class="brand-mark" aria-hidden="true">FSW</div>
+        <div class="brand-text">
+          <p class="brand-title">Student Portal</p>
+          <p class="brand-subtitle">Accessible profile & academic summary</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          Menu
+        </button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#enrollment">Enrollment</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <h1 id="heroTitle">Sherwin Milano</h1>
+          <p class="hero-lead">
+            Academic snapshot for the current semester — designed with accessibility in mind.
+          </p>
+
+          <div class="badges" role="list" aria-label="Key academic info">
+            <div class="badge" role="listitem">
+              <p class="badge-label">GPA</p>
+              <p class="badge-value" aria-label="GPA 3 point 1">3.1</p>
+            </div>
+            <div class="badge" role="listitem">
+              <p class="badge-label">Status</p>
+              <p class="badge-value">Enrolled this semester</p>
+            </div>
+            <div class="badge" role="listitem">
+              <p class="badge-label">Program</p>
+              <p class="badge-value">A.A. (In Progress)</p>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#enrollment">View current classes</a>
+            <a class="btn" href="#academics">Academic details</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile card">
+          <h2 class="card-title">Profile</h2>
+          <dl class="meta">
+            <div>
+              <dt>School</dt>
+              <dd>Florida SouthWestern State College</dd>
+            </div>
+            <div>
+              <dt>Semester</dt>
+              <dd>Current</dd>
+            </div>
+            <div>
+              <dt>Academic standing</dt>
+              <dd>Good standing</dd>
+            </div>
+          </dl>
+          <p class="muted">
+            Tip: Update content in <strong>index.html</strong> to match your exact classes and dates.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="overview" class="section" aria-labelledby="overviewTitle">
+      <div class="wrap">
+        <h2 id="overviewTitle">Overview</h2>
+        <div class="grid-2">
+          <article class="panel">
+            <h3>About this page</h3>
+            <p>
+              This is a lightweight, accessible student profile site with keyboard-friendly navigation,
+              clear headings, readable contrast, and responsive layout.
+            </p>
+            <ul>
+              <li>Skip link for keyboard users</li>
+              <li>Visible focus states</li>
+              <li>Mobile-friendly menu</li>
+              <li>Semantic landmarks and labels</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Academic summary</h3>
+            <p>
+              Current GPA: <strong>3.1</strong>. You are <strong>enrolled in classes for this semester</strong>.
+            </p>
+            <p class="callout" role="note" aria-label="Important note">
+              If you plan to publish this publicly, only include details you’re comfortable sharing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="academics" class="section alt" aria-labelledby="academicsTitle">
+      <div class="wrap">
+        <h2 id="academicsTitle">Academics</h2>
+
+        <div class="grid-3">
+          <article class="panel">
+            <h3>GPA</h3>
+            <p class="big-number" aria-label="3 point 1 GPA">3.1</p>
+            <p class="muted">Cumulative GPA (editable)</p>
+          </article>
+
+          <article class="panel">
+            <h3>Progress</h3>
+            <p><strong>Enrolled</strong> for the current semester.</p>
+            <p class="muted">Add credits earned, milestones, or honors here.</p>
+          </article>
+
+          <article class="panel">
+            <h3>Goals</h3>
+            <ul>
+              <li>Maintain steady GPA improvement</li>
+              <li>Complete core requirements</li>
+              <li>Prepare for next academic step</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="enrollment" class="section" aria-labelledby="enrollmentTitle">
+      <div class="wrap">
+        <h2 id="enrollmentTitle">Current Enrollment</h2>
+        <p class="muted">Replace these sample classes with your real schedule.</p>
+
+        <div class="table-wrap" role="region" aria-label="Current classes table" tabindex="0">
+          <table class="table">
+            <caption class="sr-only">List of classes enrolled in this semester</caption>
+            <thead>
+              <tr>
+                <th scope="col">Course</th>
+                <th scope="col">Section</th>
+                <th scope="col">Days</th>
+                <th scope="col">Time</th>
+                <th scope="col">Location</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ENC 1101 — Composition I</td>
+                <td>01</td>
+                <td>Mon/Wed</td>
+                <td>10:00–11:15</td>
+                <td>Campus / Online</td>
+              </tr>
+              <tr>
+                <td>MAC 2233 — Business Calculus</td>
+                <td>02</td>
+                <td>Tue/Thu</td>
+                <td>12:30–1:45</td>
+                <td>Campus</td>
+              </tr>
+              <tr>
+                <td>ECO 2013 — Macroeconomics</td>
+                <td>05</td>
+                <td>Online</td>
+                <td>Asynchronous</td>
+                <td>Online</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel" style="margin-top: 1rem;">
+          <h3>Enrollment status</h3>
+          <p>
+            Status: <strong>Enrolled for this semester</strong>.
+          </p>
+          <p class="muted">
+            Add a note like “Full-time” or “Part-time” if you want.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <h2 id="contactTitle">Contact</h2>
+
+        <form class="form" aria-label="Contact form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <button class="btn primary" type="submit">Send</button>
+          <p class="muted">
+            This is a demo form (no backend). To make it functional, connect it to a service (Formspree, Netlify Forms, etc.).
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> Sherwin Milano • Accessible Student Portal</p>
+      <p class="muted">Built with semantic HTML, responsive CSS, and keyboard-friendly navigation.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
